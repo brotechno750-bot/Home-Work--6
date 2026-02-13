@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+}
+.div1 {
+  max-width: 1521px;
+  height: 1000px;
+  background: linear-gradient(311.76deg, #d4e7fe -15.24%, #ffffff 78.85%);
+  .div1all {
+    padding-top: 30px;
+
+    .div1text {
+      width: 1520px;
+      height: 60px;
+      background-color: aqua;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+
+      .div1pic1 {
+        width: 143px;
+        height: 33.99981689453125px;
+        margin-left: -100px;
+      }
+      .div1home {
+        display: flex;
+        margin-left: -280px;
+        gap: 20px;
+        h3 {
+          font-family: Inter;
+          font-weight: 600;
+          font-size: 14px;
+        }
+        p {
+          font-family: Inter;
+          font-weight: 500;
+          font-size: 14px;
+        }
+        div {
+          gap: 10px;
+          display: flex;
+          align-items: center;
+          img {
+            width: 9px;
+            height: 9px;
+          }
+        }
+      }
+
+      .div1buts {
+        width: 105px;
+        height: 32px;
+        top: 40px;
+        border: 1px solid #e5e5e5;
+        background-color: white;
+        font-family: Inter;
+        font-weight: 400;
+        font-size: 12px;
+        color: #686868;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        img {
+          width: 12px;
+          height: 12px;
+        }
+      }
+    }
+
+    .div1tah {
+      width: 1521px;
+      height: 502px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      
+      margin-top: 72px;
+      gap: 69px;
+
+      .div1tahchap {
+        width: 515px;
+        height: 366px;
+        
+        div {
+          width: 177px;
+          height: 36px;
+          border-radius: 8px;
+          background-color: #c2dcff;
+          color: #217bf4;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+
+        .div1 h1{
+          font-family: Inter;
+          font-weight: 900;
+          font-size: 56px;
+          margin-left: 50px;
+          
+        }
+        .div1tahchap h1{
+            font-size: 30px;
+        }
+      }
+      .div1tahpic {
+        width: 585.52099609375px;
+        height: 501.4718017578125px;
+        
+      }
+    }
+  }
+}
